@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project outputs
+eda_outputs/
+evaluation_outputs/
+models/
+pipeline.log
+
+# IDE
+.vscode/
+.idea/
