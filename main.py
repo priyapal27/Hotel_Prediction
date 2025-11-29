@@ -1,5 +1,7 @@
 import logging
 import sys
+import matplotlib
+matplotlib.use('Agg')
 from src.data_loader import load_data
 from src.preprocess import clean_data, encode_categorical
 from src.feature_engineering import engineer_features
